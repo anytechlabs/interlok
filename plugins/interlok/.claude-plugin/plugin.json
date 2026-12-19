@@ -1,0 +1,10 @@
+{
+  "name": "interlok",
+  "version": "1.0.0",
+  "description": "Add Interlok to a repository from Claude Code: a person approves the agent actions you can't take back, and every decision is signed into a record anyone can check offline.",
+  "author": { "name": "Interlok", "url": "https://interlok.io" },
+  "homepage": "https://interlok.io/docs/quickstart.md",
+  "repository": "https://github.com/anytechlabs/interlok",
+  "license": "Apache-2.0",
+  "keywords": ["interlok", "approvals", "human-in-the-loop", "audit", "mcp"]
+}

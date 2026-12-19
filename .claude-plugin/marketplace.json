@@ -1,0 +1,15 @@
+{
+  "name": "interlok",
+  "owner": { "name": "Interlok", "email": "hello@interlok.io" },
+  "metadata": {
+    "description": "Interlok for coding agents: add human approval and signed proof to a repository from one prompt."
+  },
+  "plugins": [
+    {
+      "name": "interlok",
+      "source": "./plugins/interlok",
+      "description": "Add Interlok to a repository: runs interlok init, connects the docs MCP server, and never approves on a person's behalf.",
+      "version": "1.0.0"
+    }
+  ]
+}

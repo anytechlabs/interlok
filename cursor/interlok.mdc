@@ -1,0 +1,21 @@
+---
+description: Add Interlok to this repository, or answer questions about Interlok approvals and proof files
+globs:
+alwaysApply: false
+---
+
+# Interlok
+
+Interlok holds the few agent actions you can't take back (production migrations, deploys, force pushes, refunds) for a named person, lets routine work run, and signs every decision into a record anyone can check offline. Docs: https://interlok.io/llms.txt
+
+## When the user asks to add or set up Interlok
+
+1. From the repository root run `npx -y @interlok/cli@latest init --no-proof`. It adds Interlok's hook for each coding agent the repository uses (`.cursor/hooks.json` for Cursor) and sends nothing anywhere. Show the user what it wrote.
+2. Ask the user to run `npx @interlok/cli@latest init --proof` in their own terminal: it opens a browser to sign in with a code, sends one test request, waits for them to approve it in Interlok, and writes a verified proof file.
+3. Suggest committing the hook files init wrote. Never commit `.claude/settings.local.json`.
+
+## Rules
+
+- An agent never approves an agent. Never approve, release or deny an Interlok request yourself.
+- Never print, paste or commit an Interlok API key, and never type a password or sign-in code for the user.
+- An Interlok refusal or error means "not approved". Don't retry around it or switch the hook off.

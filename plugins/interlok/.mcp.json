@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "interlok-docs": {
+      "type": "http",
+      "url": "https://interlok.io/api/public/docs-mcp"
+    }
+  }
+}
